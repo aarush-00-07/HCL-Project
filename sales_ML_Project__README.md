@@ -159,4 +159,6 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · Classifica
 
 ## Project Context
 
-Prepared as a III Year Engineering Machine Learning capstone/practicum project using the supplied Sales Deal Win/Loss and Revenue Forecasting brief and guided Jupyter notebook.
+Prepared as a II Year Engineering Machine Learning capstone/practicum project using the supplied Sales Deal Win/Loss and Revenue Forecasting brief and guided Jupyter notebook.
+
+By : Arush Pandey (0251BTCS035)
